@@ -1,3 +1,0 @@
-module.exports=[19089,a=>{"use strict";var b=a.i(7997),c=a.i(95936);a.s(["default",0,function(){return(0,b.jsxs)("main",{className:"flex min-h-[60vh] flex-col items-center justify-center px-6 text-center",children:[(0,b.jsx)("h1",{className:"text-3xl font-bold text-gray-900",children:"Product not found"}),(0,b.jsx)("p",{className:"mt-3 text-gray-600",children:"We could not find the product you requested."}),(0,b.jsx)(c.default,{href:"/products",className:"mt-6 rounded-lg bg-green-600 px-4 py-2 font-semibold text-white hover:bg-green-700",children:"Back to products"})]})}])},69649,function(a){a.n(a.i(19089))}];
-
-//# sourceMappingURL=src_app_products_%5Bid%5D_not-found_0fnhsdprfbtkm.js.map

@@ -1,9 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/products/%5Bid%5D/not-found.js"],"sourcesContent":["import Link from \"next/link\";\n\nexport default function ProductNotFound() {\n  return (\n    <main className=\"flex min-h-[60vh] flex-col items-center justify-center px-6 text-center\">\n      <h1 className=\"text-3xl font-bold text-gray-900\">Product not found</h1>\n\n      <p className=\"mt-3 text-gray-600\">\n        We could not find the product you requested.\n      </p>\n\n      <Link\n        href=\"/products\"\n        className=\"mt-6 rounded-lg bg-green-600 px-4 py-2 font-semibold text-white hover:bg-green-700\"\n      >\n        Back to products\n      </Link>\n    </main>\n  );\n}\n"],"names":["ProductNotFound","className","href"],"mappings":"gBAAA,EAAA,EAAA,CAAA,CAAA,wBAEe,SAASA,EACtB,MACE,CAAA,EAAA,EAAA,IAAA,EAAC,OAAA,CAAKC,UAAU,oFACd,CAAA,EAAA,EAAA,GAAA,EAAC,KAAA,CAAGA,UAAU,4CAAmC,sBAEjD,CAAA,EAAA,EAAA,GAAA,EAAC,IAAA,CAAEA,UAAU,8BAAqB,iDAIlC,CAAA,EAAA,EAAA,GAAA,EAAC,EAAA,OAAI,CAAA,CACHC,KAAK,YACLD,UAAU,8FACX,uBAKP"}},
-    {"offset": {"line": 0, "column": 580}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
-    {"offset": {"line": 0, "column": 587}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
-    {"offset": {"line": 0, "column": 615}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
-}

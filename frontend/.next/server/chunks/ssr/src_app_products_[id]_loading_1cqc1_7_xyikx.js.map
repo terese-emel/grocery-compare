@@ -1,9 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/products/%5Bid%5D/loading.js"],"sourcesContent":["export default function Loading() {\n  return (\n    <main className=\"mx-auto max-w-3xl px-6 py-10\">\n      <div className=\"animate-pulse rounded-xl border bg-white p-8 shadow-sm\">\n        <div className=\"h-64 rounded-lg bg-gray-200\" />\n        <div className=\"mt-6 h-8 w-1/2 rounded bg-gray-200\" />\n        <div className=\"mt-4 h-6 w-1/4 rounded bg-gray-200\" />\n      </div>\n    </main>\n  );\n}\n"],"names":["Loading","className"],"mappings":"iCAAe,SAASA,EACtB,MACE,CAAA,EAAA,EAAA,GAAA,EAAC,OAAA,CAAKC,UAAU,wCACd,CAAA,EAAA,EAAA,IAAA,EAAC,MAAA,CAAIA,UAAU,mEACb,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIA,UAAU,gCACf,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIA,UAAU,uCACf,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIA,UAAU,2CAIvB"}},
-    {"offset": {"line": 0, "column": 451}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
-    {"offset": {"line": 0, "column": 458}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
-    {"offset": {"line": 0, "column": 486}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
-}

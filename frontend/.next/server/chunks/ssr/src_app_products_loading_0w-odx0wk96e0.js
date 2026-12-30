@@ -1,3 +1,0 @@
-module.exports=[26640,a=>{"use strict";var b=a.i(7997);a.s(["default",0,function(){return(0,b.jsx)("main",{className:"py-10",children:(0,b.jsxs)("div",{className:"mx-auto max-w-6xl px-6",children:[(0,b.jsx)("div",{className:"mb-6 h-9 w-40 animate-pulse rounded bg-gray-200"}),(0,b.jsx)("div",{className:"grid gap-6 sm:grid-cols-2 lg:grid-cols-3",children:[1,2,3].map(a=>(0,b.jsx)("div",{className:"h-64 animate-pulse rounded-xl bg-gray-200"},a))})]})})}])},13117,function(a){a.n(a.i(26640))}];
-
-//# sourceMappingURL=src_app_products_loading_0w-odx0wk96e0.js.map

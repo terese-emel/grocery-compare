@@ -1,9 +1,0 @@
-{
-  "version": 3,
-  "sources": [],
-  "sections": [
-    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/products/%5Bid%5D/edit/loading.js"],"sourcesContent":["export default function Loading() {\n  return (\n    <main className=\"mx-auto max-w-xl px-6 py-10\">\n      <div className=\"animate-pulse rounded-xl border bg-white p-6 shadow-sm\">\n        <div className=\"mb-6 h-9 w-48 rounded bg-gray-200\" />\n        <div className=\"mb-5 h-10 rounded bg-gray-200\" />\n        <div className=\"mb-5 h-10 rounded bg-gray-200\" />\n        <div className=\"h-10 w-32 rounded bg-gray-200\" />\n      </div>\n    </main>\n  );\n}\n"],"names":["Loading","className"],"mappings":"iCAAe,SAASA,EACtB,MACE,CAAA,EAAA,EAAA,GAAA,EAAC,OAAA,CAAKC,UAAU,uCACd,CAAA,EAAA,EAAA,IAAA,EAAC,MAAA,CAAIA,UAAU,mEACb,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIA,UAAU,sCACf,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIA,UAAU,kCACf,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIA,UAAU,kCACf,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIA,UAAU,sCAIvB"}},
-    {"offset": {"line": 0, "column": 507}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
-    {"offset": {"line": 0, "column": 514}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
-    {"offset": {"line": 0, "column": 542}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
-}
