@@ -1,0 +1,15 @@
+{
+  "node": {
+    "409a13796b4e462e60c7026074570f70397e5060c2": {
+      "workers": {
+        "app/products/page": {
+          "moduleId": 33513,
+          "async": false
+        }
+      },
+      "exportedName": "removeProduct",
+      "filename": "src/actions/productActions.js"
+    }
+  },
+  "edge": {}
+}

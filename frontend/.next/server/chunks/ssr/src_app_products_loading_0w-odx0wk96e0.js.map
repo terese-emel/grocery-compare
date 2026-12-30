@@ -1,0 +1,9 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 39}, "map": {"version":3,"sources":["../../../../src/app/products/loading.js"],"sourcesContent":["export default function Loading() {\n  return (\n    <main className=\"py-10\">\n      <div className=\"mx-auto max-w-6xl px-6\">\n        <div className=\"mb-6 h-9 w-40 animate-pulse rounded bg-gray-200\" />\n\n        <div className=\"grid gap-6 sm:grid-cols-2 lg:grid-cols-3\">\n          {[1, 2, 3].map((item) => (\n            <div\n              key={item}\n              className=\"h-64 animate-pulse rounded-xl bg-gray-200\"\n            />\n          ))}\n        </div>\n      </div>\n    </main>\n  );\n}\n"],"names":["Loading","className","map","item"],"mappings":"iCAAe,SAASA,EACtB,MACE,CAAA,EAAA,EAAA,GAAA,EAAC,OAAA,CAAKC,UAAU,iBACd,CAAA,EAAA,EAAA,IAAA,EAAC,MAAA,CAAIA,UAAU,mCACb,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIA,UAAU,oDAEf,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAAIA,UAAU,oDACZ,CAAC,EAAG,EAAG,EAAE,CAACC,GAAG,CAAC,AAACC,GACd,CAAA,EAAA,EAAA,GAAA,EAAC,MAAA,CAECF,UAAU,6CADLE,UAQnB"}},
+    {"offset": {"line": 0, "column": 456}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}},
+    {"offset": {"line": 0, "column": 463}, "map": {"version":3,"sources":[],"names":[],"mappings":""}},
+    {"offset": {"line": 0, "column": 491}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

@@ -1,0 +1,33 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/add-product/layout,_N_T_/add-product/page,_N_T_/add-product"
+  },
+  "segmentPaths": [
+    "/_tree",
+    "/add-product/__PAGE__"
+  ],
+  "prefetchHints": {
+    "hints": 64,
+    "slots": {
+      "children": {
+        "hints": 96,
+        "slots": {
+          "children": {
+            "hints": 160,
+            "slots": null
+          }
+        }
+      }
+    }
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/00c8665d839942cc526d05af01bb2cfe6cb178c83a8636d44f039ecf68b0518d/$/add-product",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/add-product/page"
+    },
+    "isFallback": false
+  }
+}

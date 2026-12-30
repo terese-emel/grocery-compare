@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 0, "column": 38}, "map": {"version":3,"sources":["../../../../src/app/products/error.js"],"sourcesContent":["\"use client\";\n\nexport default function ProductsError({ reset }) {\n  return (\n    <main className=\"flex min-h-[60vh] flex-col items-center justify-center px-6 text-center\">\n      <h1 className=\"text-3xl font-bold text-gray-900\">Something went wrong</h1>\n\n      <p className=\"mt-3 text-gray-600\">We could not load the products.</p>\n\n      <button\n        onClick={() => reset()}\n        className=\"mt-6 rounded-lg bg-green-600 px-4 py-2 font-semibold text-white hover:bg-green-700\"\n      >\n        Try again\n      </button>\n    </main>\n  );\n}\n"],"names":["ProductsError","reset","className","onClick"],"mappings":"kCAEe,SAASA,AAAc,OAAEC,CAAK,CAAE,EAC7C,MACE,CAAA,EAAA,EAAA,IAAA,EAAC,OAAA,CAAKC,UAAU,oFACd,CAAA,EAAA,EAAA,GAAA,EAAC,KAAA,CAAGA,UAAU,4CAAmC,yBAEjD,CAAA,EAAA,EAAA,GAAA,EAAC,IAAA,CAAEA,UAAU,8BAAqB,oCAElC,CAAA,EAAA,EAAA,GAAA,EAAC,SAAA,CACCC,QAAS,IAAMF,IACfC,UAAU,8FACX,gBAKP"}},
+    {"offset": {"line": 0, "column": 557}, "map": {"version":3,"sources":[],"names":[],"mappings":"A"}}]
+}

@@ -1,0 +1,35 @@
+{
+  "node": {
+    "409a13796b4e462e60c7026074570f70397e5060c2": {
+      "workers": {
+        "app/add-product/page": {
+          "moduleId": 81508,
+          "async": false
+        }
+      },
+      "exportedName": "removeProduct",
+      "filename": "src/actions/productActions.js"
+    },
+    "606596491ad985985709151240a1f0c7003c35f820": {
+      "workers": {
+        "app/add-product/page": {
+          "moduleId": 81508,
+          "async": false
+        }
+      },
+      "exportedName": "createProduct",
+      "filename": "src/actions/productActions.js"
+    },
+    "703cf84e9eac96d38f295488b57f3d97222223dca9": {
+      "workers": {
+        "app/add-product/page": {
+          "moduleId": 81508,
+          "async": false
+        }
+      },
+      "exportedName": "editProduct",
+      "filename": "src/actions/productActions.js"
+    }
+  },
+  "edge": {}
+}

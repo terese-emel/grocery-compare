@@ -1,0 +1,3 @@
+module.exports=[6347,a=>{"use strict";var b=a.i(87924);a.s(["default",0,function({reset:a}){return(0,b.jsxs)("main",{className:"flex min-h-[60vh] flex-col items-center justify-center px-6 text-center",children:[(0,b.jsx)("h1",{className:"text-3xl font-bold text-gray-900",children:"Something went wrong"}),(0,b.jsx)("p",{className:"mt-3 text-gray-600",children:"We could not load the products."}),(0,b.jsx)("button",{onClick:()=>a(),className:"mt-6 rounded-lg bg-green-600 px-4 py-2 font-semibold text-white hover:bg-green-700",children:"Try again"})]})}])}];
+
+//# sourceMappingURL=src_app_products_error_1ir-fz2cigrgb.js.map

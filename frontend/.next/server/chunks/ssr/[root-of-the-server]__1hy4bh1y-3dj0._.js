@@ -1,0 +1,3 @@
+module.exports=[68611,a=>{"use strict";let b={src:a.i(10585).default,width:48,height:48};a.s(["default",0,b])},7703,a=>{"use strict";var b=a.i(7997);a.s(["default",0,function(){return(0,b.jsx)("main",{className:"flex min-h-screen items-center justify-center bg-gray-100",children:(0,b.jsx)("h1",{className:"text-4xl font-bold text-green-600",children:"Grocery Compare"})})}])},93695,(a,b,c)=>{b.exports=a.x("next/dist/shared/lib/no-fallback-error.external.js",()=>require("next/dist/shared/lib/no-fallback-error.external.js"))},10585,a=>{a.v("/_next/static/media/favicon.117ezoe8m31dk.ico"+(globalThis.NEXT_CLIENT_ASSET_SUFFIX||""))},57339,function(a){a.n(a.i(7703))}];
+
+//# sourceMappingURL=%5Broot-of-the-server%5D__1hy4bh1y-3dj0._.js.map

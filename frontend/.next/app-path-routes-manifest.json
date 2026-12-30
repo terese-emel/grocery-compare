@@ -1,0 +1,12 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/add-product/page": "/add-product",
+  "/favicon.ico/route": "/favicon.ico",
+  "/page": "/",
+  "/products/[id]/compare/page": "/products/[id]/compare",
+  "/products/[id]/edit/page": "/products/[id]/edit",
+  "/products/[id]/offers/page": "/products/[id]/offers",
+  "/products/[id]/page": "/products/[id]",
+  "/products/page": "/products"
+}
